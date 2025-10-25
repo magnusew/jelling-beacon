@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/CMakeFiles/l2_e2_sol"
+		},
+		{
+			"file" : "/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/CMakeFiles/l2_e2_sol.rule"
+		},
+		{
+			"file" : "/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/CMakeFiles/l2_e2_sol-complete.rule"
+		},
+		{
+			"file" : "/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-build.rule"
+		},
+		{
+			"file" : "/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-configure.rule"
+		},
+		{
+			"file" : "/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-download.rule"
+		},
+		{
+			"file" : "/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-install.rule"
+		},
+		{
+			"file" : "/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-mkdir.rule"
+		},
+		{
+			"file" : "/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-patch.rule"
+		},
+		{
+			"file" : "/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"l2_e2_sol"
+		],
+		"name" : "l2_e2_sol"
+	}
+}

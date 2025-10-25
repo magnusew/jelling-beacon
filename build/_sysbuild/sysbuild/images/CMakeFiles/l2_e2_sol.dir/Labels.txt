@@ -1,0 +1,13 @@
+# Target labels
+ l2_e2_sol
+# Source files and their labels
+/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/CMakeFiles/l2_e2_sol
+/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/CMakeFiles/l2_e2_sol.rule
+/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/CMakeFiles/l2_e2_sol-complete.rule
+/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-build.rule
+/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-configure.rule
+/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-download.rule
+/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-install.rule
+/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-mkdir.rule
+/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-patch.rule
+/Users/magnus/Documents/dev/projects/bt-fund/l2/l2_e2_sol/build/_sysbuild/sysbuild/images/l2_e2_sol-prefix/src/l2_e2_sol-stamp/l2_e2_sol-update.rule
